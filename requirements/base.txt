@@ -70,7 +70,7 @@ cryptography==45.0.6
     #   mozilla-django-oidc
     #   pyopenssl
     #   webauthn
-django==5.2.5
+django==5.2.11
     # via
     #   commonground-api-common
     #   django-admin-index
