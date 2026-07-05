@@ -52,5 +52,8 @@
     "webpack-dev-server": "latest",
     "webpack-stream": "latest",
     "yargs": "16"
+  },
+  "overrides": {
+    "shell-quote": "1.8.4"
   }
 }
